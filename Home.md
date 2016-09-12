@@ -1,4 +1,4 @@
-Welcome to the Bayes-Forest Toolbox wiki!
+# Bayes-Forest Toolbox
 
 ### Realistic data-based stochastic modelling of tree morphologies
 
