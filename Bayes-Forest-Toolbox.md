@@ -1,6 +1,5 @@
-# Bayes-Forest Toolbox
 
-### Realistic data-based stochastic modelling of tree morphologies
+# Realistic data-based stochastic modelling of tree morphologies
 
 We offer an approach to model structure/morphology of trees by iteratively optimizing "distance" between empirical distributions describing structure of the data tree (as obtained from the laser scanning) and those describing structure of a Stochastic Structural tree Model (SSM). The resulting SSM has 'optimal' parameter values to produce trees *statistically* similar to the data tree and to each other, that is the SSM sample trees are not exact copies of each other. Thus, unlimited number of sample trees can be generated.
 
