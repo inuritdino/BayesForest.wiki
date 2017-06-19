@@ -1,1 +1,3 @@
-![BayesForest Overview](images/bf_overview.jpg)
+[[images/bf_overview.jpg]]
+
+This is the Home page.
