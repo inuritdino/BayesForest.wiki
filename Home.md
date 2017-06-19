@@ -1,3 +1,3 @@
-![BayesForest overview](images/bf_overview.jpg "BayesForest overview")
+[[images/bf_overview.jpg]]
 
 This is the Home page.
