@@ -1,3 +1,3 @@
-[[images/bf_overview.jpg]]
+[[bf_overview.jpg]]
 
 This is the Home page.
