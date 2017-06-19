@@ -1,1 +1,1 @@
-![BayesForest Overview](./bf_overview.jpg)
+![BayesForest Overview](images/bf_overview.jpg)
