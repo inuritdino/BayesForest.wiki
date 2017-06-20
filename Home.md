@@ -2,9 +2,9 @@
 
 ## BayesForest: a data-driven generator of clonal tree morphologies
 
-BayesForest is an algorithm for realistic modeling of _morphological clones_. Here
-the morphological clones are defined as trees similar (and not the same) at the
-tree-level structure with varying fine-scale structural detail.
+BayesForest is an algorithm for realistic modeling of _morphological tree
+clones_. Here the morphological clones are defined as trees similar (and not the
+same) at the tree-level structure with varying fine-scale structural detail.
 
 The BayesForest algorithm is composed of several sub-algorithms ultimately connected
 to each other and constituting an algorithmic pipeline. The pipeline is highly
@@ -47,7 +47,7 @@ measure of proximity between any two data sets.
 5. _Optimization routine_, that is a numerical procedure capable of finding a minimum
 of any given function (Newton algorithm, genetic algorithm etc.).
 
-
+The connection between these components is further outlined in the main figure above.
 
 
 
