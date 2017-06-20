@@ -33,8 +33,9 @@ reconstruction algorithm in [[1](#id1)] and its validation in [[2-5](#id2)].
 
 2. _Stochastic Structural Model_ (SSM): the MODEL tree, an analytical tree growth
 model with (some) stochastic rules of growth. The usual application specific choice
-is a Functional-Structural Plant Model (FSPM); structural model with heuristic rules
-for growth (SHM or procedural model) is a better choice for more general purpose.
+is a Functional-Structural Plant Model (FSPM) as in [[6](#id6)]; structural model
+with heuristic rules for growth (SHM or procedural model) is a better choice for more
+general purpose (as in [[7](#id7)]).
 
 3. _Structural data set_, that is a collection of structural features (empirical
 distributions) _U_ relating different physical dimensions as well as spatial location
@@ -50,9 +51,6 @@ of any given function (Newton algorithm, genetic algorithm etc.).
 ### Algorithm outline
 
 The connection between the main components is outlined in the main figure above.
-
-
-
 
 
 ------
@@ -77,3 +75,11 @@ Structure Modeling. Remote Sensing. 2014;6:3906-3922.
 [5] Raumonen P, Casella E, Calders K, Murphy S, Åkerblom M, Kaasalainen
 M. Massive-scale Tree Modelling from TLS Data. ISPRS Annals of the Photogrammetry,
 Remote Sensing and Spatial Information Sciences. 2015;II-3/W4:189-196.
+
+<a name="id6">[6]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
+Mikko Kaasalainen, Data-based stochastic modeling of tree growth and structure
+formation, _Silva Fennica_, **50**, 2016.
+
+<a name="id7">[7]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
+Mikko Kaasalainen, Bayes Forest: a data-intensive generator of morphological tree
+clones, _GigaScience_, **in press**.
