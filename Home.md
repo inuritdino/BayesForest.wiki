@@ -37,10 +37,9 @@ is a Functional-Structural Plant Model (FSPM) as in [[6](#id6)]; structural mode
 with heuristic rules for growth (SHM or procedural model) is a better choice for more
 general purpose (as in [[7](#id7)]).
 
-3. _Structural data set_, that is a collection of structural features (empirical
-distributions) _U_ relating different physical dimensions as well as spatial location
-of various parts and segments of a tree with optional sorting by the topological
-order.
+3. _Structural data set U_, that is a collection of structural features (empirical
+distributions) relating different physical dimensions as well as spatial location of
+various parts and segments of a tree with optional sorting by the topological order.
 
 4. _Measure of structural distance/dissimilarity_ <em>D<sub>S</sub></em>, that is a
 measure of proximity between any two data sets.
