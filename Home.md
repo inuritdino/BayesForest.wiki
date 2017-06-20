@@ -27,32 +27,27 @@ not exact copies of each other.
 BayesForest is based upon five distinct parts:
 
 1. _Quantitative Structural Model_ (QSM): the DATA tree. We propose using Terrestrial
-Laser Scanning for generating QSM --- faster obtaining of the raw data and easier
-extraction of the model with geometry and topology defined (see the reconstruction
-algorithm in [1-5](#id1)).
+Laser Scanning (TLS) for generating QSM -- faster obtaining of the raw data and
+easier extraction of the model with geometry and topology defined (see the
+reconstruction algorithm in [1-5](#id1)).
 
-that is to be obtained from the Terrestrial
-Laser Scanning (TLS) data (see [Raumonen et al., *Remote Sensing* 2013]).
+2. _Stochastic Structural Model_ (SSM): the MODEL tree is an analytical tree growth
+model with (some) stochastic rules of growth. The usual application specific choice
+is a Functional-Structural Plant Model (FSPM); structural model with heuristic rules
+for growth (SHM or procedural model) is a better choice for more general purpose.
 
-2. _Stochastic Structural Model_ (SSM), that is an analytical tree growth model. For
-example, one of Functional-Structural Plant Models (FSPM) or structural models with
-heuristic rules for growth (SHM or procedural models).
+3. _Structural data sets_, that is data sets _U_ relating different physical
+dimensions as well as spatial location of various parts and segments of a tree with
+optional sorting by the topological order.
 
-3. _Structural data sets_,
-that is data sets U relating different physical dimensions as well as spatial
-location of various parts and segments of a tree with optional sorting by the
-topological characteristics.
+4. _Measure of structural distance_, <em>D<subscript>S</subscript></em> that is a
+measure of proximity between any two data sets.
 
-4. _Measure of structural distance_, that is a measure
-of proximity between any two data sets, in other words, a value quantifying how
-similar the two data sets are.
-
-5. _Optimization routine_, that is an iterative
-procedure capable of finding a minimum of any given function (Newton algorithm,
-genetic algorithm etc.).
+5. _Optimization routine_, that is an iterative procedure capable of finding a
+minimum of any given function (Newton algorithm, genetic algorithm etc.).
 
 
-
+------
 #### References
 
 <a name="id1">[1]</a> Raumonen P, Kaasalainen M, Åkerblom M, Kaasalainen S, Kaartinen
