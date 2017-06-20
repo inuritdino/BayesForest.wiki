@@ -36,15 +36,19 @@ model with (some) stochastic rules of growth. The usual application specific cho
 is a Functional-Structural Plant Model (FSPM); structural model with heuristic rules
 for growth (SHM or procedural model) is a better choice for more general purpose.
 
-3. _Structural data sets_, that is data sets _U_ relating different physical
-dimensions as well as spatial location of various parts and segments of a tree with
-optional sorting by the topological order.
+3. _Structural data set_, that is a collection of structural features (empirical
+distributions) _U_ relating different physical dimensions as well as spatial location
+of various parts and segments of a tree with optional sorting by the topological
+order.
 
-4. _Measure of structural distance_, <em>D<subscript>S</subscript></em> that is a
+4. _Measure of structural distance/dissimilarity_, <em>D<sub>S</sub></em> that is a
 measure of proximity between any two data sets.
 
-5. _Optimization routine_, that is an iterative procedure capable of finding a
-minimum of any given function (Newton algorithm, genetic algorithm etc.).
+5. _Optimization routine_, that is a numerical procedure capable of finding a minimum
+of any given function (Newton algorithm, genetic algorithm etc.).
+
+
+
 
 
 ------
