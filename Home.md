@@ -29,7 +29,7 @@ BayesForest is based upon five distinct parts:
 1. _Quantitative Structural Model_ (QSM): the DATA tree. We propose using Terrestrial
 Laser Scanning (TLS) for generating QSM -- faster obtaining of the raw data and
 easier extraction of the model with geometry and topology defined (see the
-reconstruction algorithm in [1-5](#id1)).
+reconstruction algorithm in [1](#id1) and its validation in [2-5](#id2).
 
 2. _Stochastic Structural Model_ (SSM): the MODEL tree is an analytical tree growth
 model with (some) stochastic rules of growth. The usual application specific choice
@@ -58,8 +58,8 @@ of any given function (Newton algorithm, genetic algorithm etc.).
 H, Vastaranta M, et al. Fast Automatic Precision Tree Models from Terrestrial Laser
 Scanner Data. Remote Sensing. 2013;5:491-520.
 
-[2] Calders K, Newnham G, Burt A, Murphy S, Raumonen P, Herold M, et
-al. Nondestructive estimates of above-ground biomass using terrestrial laser
+<a name="id2">[2]</a> Calders K, Newnham G, Burt A, Murphy S, Raumonen P, Herold M,
+et al. Nondestructive estimates of above-ground biomass using terrestrial laser
 scanning. Methods in Ecol Evol. 2015;6:198-208.
 
 [3] Hackenberg J, Spiecker H, Calders K, Disney M, Raumonen P. SimpleTree - an
