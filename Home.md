@@ -1,6 +1,6 @@
 [[images/bf_overview.jpg]]
 
-## BayesForest: a data-driven generator of tree morphologies
+## BayesForest: a data-driven generator of clonal tree morphologies
 
 BayesForest is an algorithm for realistic modeling of _morphological clones_. Here
 the morphological clones are defined as trees similar (and not the same) at the
@@ -14,5 +14,63 @@ depending on efficiency or application.
 BayesForest Toolbox is a Matlab-based programmable wrapper for running the pipeline,
 handling necessary data, and facilitating tree morphology exploration.
 
+### Essence
 
-### Realistic data-based stochastic modelling of tree morphologies
+BayesForest produces clonal tree morphologies by iteratively minimizing a "distance"
+between empirical distributions of structural features of DATA and MODEL trees by
+varying parameters of the MODEL. The resulting best-fit MODEL tree has "optimal"
+parameter values that generate trees _statistically_ similar to the DATA tree, but
+not exact copies of each other.
+
+### Main constituents
+
+BayesForest is based upon five distinct parts:
+
+1. _Quantitative Structural Model_ (QSM): the DATA tree. We propose using Terrestrial
+Laser Scanning for generating QSM --- faster obtaining of the raw data and easier
+extraction of the model with geometry and topology defined (see the reconstruction
+algorithm in [1-5](#id1)).
+
+that is to be obtained from the Terrestrial
+Laser Scanning (TLS) data (see [Raumonen et al., *Remote Sensing* 2013]).
+
+2. _Stochastic Structural Model_ (SSM), that is an analytical tree growth model. For
+example, one of Functional-Structural Plant Models (FSPM) or structural models with
+heuristic rules for growth (SHM or procedural models).
+
+3. _Structural data sets_,
+that is data sets U relating different physical dimensions as well as spatial
+location of various parts and segments of a tree with optional sorting by the
+topological characteristics.
+
+4. _Measure of structural distance_, that is a measure
+of proximity between any two data sets, in other words, a value quantifying how
+similar the two data sets are.
+
+5. _Optimization routine_, that is an iterative
+procedure capable of finding a minimum of any given function (Newton algorithm,
+genetic algorithm etc.).
+
+
+
+#### References
+
+<a name="id1">[1]</a> Raumonen P, Kaasalainen M, Åkerblom M, Kaasalainen S, Kaartinen
+H, Vastaranta M, et al. Fast Automatic Precision Tree Models from Terrestrial Laser
+Scanner Data. Remote Sensing. 2013;5:491-520.
+
+[2] Calders K, Newnham G, Burt A, Murphy S, Raumonen P, Herold M, et
+al. Nondestructive estimates of above-ground biomass using terrestrial laser
+scanning. Methods in Ecol Evol. 2015;6:198-208.
+
+[3] Hackenberg J, Spiecker H, Calders K, Disney M, Raumonen P. SimpleTree - an
+efficient open source tool to build tree models from TLS
+clouds. Forests. 2015;6:4245-4294.
+
+[4] Kaasalainen S, Krooks A, Liski J, Raumonen P, Kaartinen H, Kaasalainen M, et
+al. Change Detection of Tree Biomass with Terrestrial Laser Scanning and Quantitative
+Structure Modeling. Remote Sensing. 2014;6:3906-3922.
+
+[5] Raumonen P, Casella E, Calders K, Murphy S, Åkerblom M, Kaasalainen
+M. Massive-scale Tree Modelling from TLS Data. ISPRS Annals of the Photogrammetry,
+Remote Sensing and Spatial Information Sciences. 2015;II-3/W4:189-196.
