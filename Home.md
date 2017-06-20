@@ -52,6 +52,28 @@ of any given function (Newton algorithm, genetic algorithm etc.).
 
 The connection between the main components is outlined in the main figure above.
 
+###### Stage A: Preparation
+
+Stage A is a preliminary phase, in which: 
+
+- QSM is reconstructed from the TLS point cloud from a real tree; geometrical and topological relationships are reconstructed too;
+- QSM is processed to yield the structural data sets <em>U<sub>d</sub></em>.
+
+###### Stage B: Main cycle
+
+Stage B is an iterative optimization process, thus it is a cycle, in which:
+
+- SSM is simulated for a given parameter set;
+- structural data sets <em>U<sub>m</sub></em> are extracted from SSM;
+- comparison is done between <em>U<sub>d</sub></em> and <em>U<sub>m</sub></em> by means of the distance;
+- SSM parameters are adjusted and the cycle is repeated.
+
+The optimization algorithm makes sure that the distance *decreases* in each iteration
+of the cycle. The exit from the cycle is attained when no improvement of the distance
+is possible. The minimum distance SSM is called "best-fit" SSM.
+
+The best-fit SSM, being a stochastic model, can generate morphological clones, given
+different random sequences used in the SSM simulation.
 
 ------
 #### References
