@@ -1,5 +1,5 @@
-<p style="text-align: center;">BayesForest Toolbox 1.0</p>
+<p align="center"><em>BayesForest Toolbox 1.0</em></p>
 
-<p style="text-align: center">Developed in Tampere University of Technology</p>
+<p align="center">Developed in The Inverse Problems Group, Tampere University of Technology</p>
 
-<p style="text-align: center;">2015-2017</p>
+<p align="center">2015-2017</p>
