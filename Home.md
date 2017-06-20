@@ -29,7 +29,7 @@ BayesForest is based upon five distinct parts:
 1. _Quantitative Structural Model_ (QSM): the DATA tree. We propose using Terrestrial
 Laser Scanning (TLS) for generating QSM -- faster obtaining of the raw data and
 easier extraction of the model with geometry and topology defined (see the
-reconstruction algorithm in [[1]](#id1) and its validation in [[2-5]](#id2).
+reconstruction algorithm in [[1](#id1)] and its validation in [[2-5](#id2)].
 
 2. _Stochastic Structural Model_ (SSM): the MODEL tree is an analytical tree growth
 model with (some) stochastic rules of growth. The usual application specific choice
