@@ -41,7 +41,7 @@ distributions) _U_ relating different physical dimensions as well as spatial loc
 of various parts and segments of a tree with optional sorting by the topological
 order.
 
-4. _Measure of structural distance/dissimilarity_, <em>D<sub>S</sub></em> that is a
+4. _Measure of structural distance/dissimilarity_ <em>D<sub>S</sub></em>, that is a
 measure of proximity between any two data sets.
 
 5. _Optimization routine_, that is a numerical procedure capable of finding a minimum
