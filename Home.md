@@ -27,11 +27,11 @@ not exact copies of each other.
 BayesForest is based upon five distinct parts:
 
 1. _Quantitative Structural Model_ (QSM): the DATA tree. We propose using Terrestrial
-Laser Scanning (TLS) for generating QSM -- faster obtaining of the raw data and
+Laser Scanning (TLS) for generating QSM &mdash; faster obtaining of the raw data and
 easier extraction of the model with geometry and topology defined (see the
 reconstruction algorithm in [[1](#id1)] and its validation in [[2-5](#id2)].
 
-2. _Stochastic Structural Model_ (SSM): the MODEL tree is an analytical tree growth
+2. _Stochastic Structural Model_ (SSM): the MODEL tree, an analytical tree growth
 model with (some) stochastic rules of growth. The usual application specific choice
 is a Functional-Structural Plant Model (FSPM); structural model with heuristic rules
 for growth (SHM or procedural model) is a better choice for more general purpose.
@@ -47,7 +47,11 @@ measure of proximity between any two data sets.
 5. _Optimization routine_, that is a numerical procedure capable of finding a minimum
 of any given function (Newton algorithm, genetic algorithm etc.).
 
-The connection between these components is further outlined in the main figure above.
+### Algorithm outline
+
+The connection between the main components is outlined in the main figure above.
+
+
 
 
 
