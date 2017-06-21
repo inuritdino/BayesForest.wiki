@@ -76,9 +76,9 @@ ga_init_ub = 210 430 20.0 30  40 15
 ga_int_con = 1,2
 
 # GA parameters
-ga_pop_size = 10
+ga_pop_size = 20
 ga_gens = 10
-ga_stall = 3
+ga_stall = 10
 ga_elite = 1
 # Fix the RNG seed for reproducible research
 ga_rng = 23
