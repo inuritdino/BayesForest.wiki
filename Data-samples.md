@@ -1,4 +1,4 @@
-#### <a name="espoo"></a>"Espoo" maple
+#### "Espoo" maple
 
 Espoo maple was measured in Norway in leaf-off conditions and the system consisted of
 a phase-shift based terrestrial laser scanner, namely the Leica HDS6100 with a
