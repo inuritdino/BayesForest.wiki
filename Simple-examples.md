@@ -135,7 +135,8 @@ so called 'Average distance' between individuals of the genetic algorithm (It is
 advised to keep it around 1.0, see [GA
 documentation](https://mathworks.com/help/gads/ga.html)).
 
-At the end of the optimization a figure pops up showing some data set 2D projections:
+At the end of the optimization a figure pops up showing some 2D projections of the
+data sets:
 
 [[tutorials/ex1/scatters.png]]
 
