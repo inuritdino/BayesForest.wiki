@@ -1,4 +1,5 @@
 ###### [[BayesForest Overview|Home]]
 ###### [[Installation | Installation]]
+###### [[Toolbox Interface | Interface]]
 ###### [[Simple examples | Simple examples]]
 ###### [[QSM samples | Data samples]]
