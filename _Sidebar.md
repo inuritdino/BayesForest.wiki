@@ -1,2 +1,2 @@
-[[BayesForest Overview|Home]]
-[[Installation | Installation]]
+## [[BayesForest Overview|Home]]
+## [[Installation | Installation]]
