@@ -39,6 +39,8 @@ will try to adjust/optimize parameters of the "SSM", which is a surrogate fake m
 producing no morphological structure and modeling no real tree growth. This phony SSM
 just generates random data for _B_<sup>2</sup> and _S_<sup>1</sup>.
 
+[Skip the explanation](#summary-of-example-1) to just run the example.
+
 ##### Phony SSM
 
 The phony SSM takes 6 parameters: first two determining number of samples in each
