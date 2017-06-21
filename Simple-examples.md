@@ -26,9 +26,14 @@ target_dir = ./
 #### Designations
 _w_ &mdash; topological order, starting with 0 for the trunk.
 
-_B_<sup><em>w</em></sup> &mdash; branch features of the topological order _w_.
+_B_<sup><em>w</em></sup> &mdash; branch related features of the topological order
+_w_.
 
-_S_<sup><em>w</em></sup> &mdash; segment features of the topological order _w_.
+_S_<sup><em>w</em></sup> &mdash; segment related features of the topological order
+_w_. Segments compose branches.
+
+This terminology was proposed in [Potapov et
+al., GigaScience](https://github.com/inuritdino/BayesForest/wiki/Home#id7).
 
 ## Example 1
 
@@ -39,7 +44,7 @@ will try to adjust/optimize parameters of the "SSM", which is a surrogate fake m
 producing no morphological structure and modeling no real tree growth. This phony SSM
 just generates random data for _B_<sup>2</sup> and _S_<sup>1</sup>.
 
-[Skip the explanation](#summary-of-example-1) to just run the example.
+[Skip the explanation](#summary-of-example-1) just to run the example.
 
 ##### Phony SSM
 
@@ -93,10 +98,10 @@ ga_init_ub = 210 430 20.0 30  40 15
 ga_int_con = 1,2
 
 # GA parameters
-ga_pop_size = 20
+ga_pop_size = 10
 ga_gens = 10
 ga_stall = 3
-ga_elite = 5
+ga_elite = 1
 # Fix the RNG seed for reproducible research
 ga_rng = 23
 
