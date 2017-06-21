@@ -23,8 +23,15 @@ and in the _input-test.txt_ file:
 # Target directory, the statement processed by the BayesForest
 target_dir = ./
 ```
+#### Designations
+
+_B_<sup><em>w</em></sup> &mdash; branch features of the topological order _w_.
+
+_S_<sup><em>w</em></sup> &mdash; segment features of the topological order _w_.
 
 ### Example 1
 
-In this primitive example, we will load 
+In this primitive example, we will load the QSM data sets _B_<sup>2</sup> and
+_S_<sup>1</sup> for [Espoo maple
+QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo). 
 
