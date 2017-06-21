@@ -160,6 +160,6 @@ The output directory:
 ```
 
 Finally, BayesForest creates a folder with the results, which is named according to
-the format _dd.m.yyyy_hh.mm_ and which contains two figures above, original
+the format _day.month.year_hour.minute_ and which contains two figures above, original
 configuration file, and some other technical files.
 
