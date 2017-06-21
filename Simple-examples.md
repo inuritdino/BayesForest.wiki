@@ -139,3 +139,27 @@ At the end of the optimization a figure pops up showing some data set 2D project
 
 [[tutorials/ex1/scatters.png]]
 
+At the Matlab prompt the results get printed:
+```
+Optimization terminated: maximum number of generations exceeded.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% The problem type was: integerconstraints
+% The best point found: 215
+% The best point found: 580
+% The best point found: 17.0077
+% The best point found: 33.2839
+% The best point found: 1.0005
+% The best point found: 14.0118
+% The fitness at the best point: 0.248039
+% I have stopped because: 0 =>
+% Optimization terminated: maximum number of generations exceeded.
+% The number of generations was : 10
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The output directory:
+<path-to-your-local-results-directory>
+```
+
+Finally, BayesForest creates a folder with the results, which is named according to
+the format _dd.m.yyyy_hh.mm_ and which contains two figures above, original
+configuration file, and some other technical files.
+
