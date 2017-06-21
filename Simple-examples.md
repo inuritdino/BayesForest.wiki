@@ -39,6 +39,8 @@ will try to adjust/optimize parameters of the "SSM", which is a surrogate fake m
 producing no morphological structure and modeling no real tree growth. This phony SSM
 just generates random data for _B_<sup>2</sup> and _S_<sup>1</sup>.
 
+##### Phony SSM
+
 The phony SSM takes 6 parameters: first two determining number of samples in each
 data set (i.e. _S_<sup>1</sup> and _B_<sup>2</sup>); the other four are mean and
 standard deviation for Gaussian noise data for two data sets.
@@ -53,11 +55,87 @@ Scatter = {x(3) + x(4)*randn(5,x(1)), x(5) + x(6)*randn(4,x(2))};
 end
 ```
 
-#####
+##### Configuration file
+
+Our example 1 configuration file is shown below:
+
+```bash
+# Test Configuration file:
+#
+# Target directory, where all calculation will be carried out, keep current
+target_dir = ./
+# Branch and Segment orders separately to extract from the structures
+branch = 2
+segment = 1
+# The Bra and Seg related tables (file names) of the target QSM
+qsm_cyl_table = EspooSegData.txt
+qsm_br_table = EspooBraData.txt
+# Do not merge the orders for the tables (it does not make any difference since
+# we have one order for each table).
+qsm_merge = 0
+
+# The fake Gaussian based data generator ("SSM") with 6 parameters to optimize:
+# mean, std and sample size for the Bra table and similarly for the Seg table.
+# See the `fake_ssm` for details
+ssm_fun = @(x)fake_ssm(x)
+
+# Global parameter ranges for the optimization
+#          1    2     3    4      5    6 
+ga_lb =  100  100 -50.0  0.0 -100.0  0.0
+ga_ub =  1000 1000 50.0 50.0  100.0 20.0 
+
+# Starting ranges (could be omitted, then generated from the global)
+ga_init_lb = 200 400 10.0 10 -40 10
+ga_init_ub = 210 430 20.0 30  40 15
+# Integer parameters
+ga_int_con = 1,2
+
+# GA parameters
+ga_pop_size = 20
+ga_gens = 10
+ga_stall = 3
+ga_elite = 5
+# Fix the RNG seed for reproducible research
+ga_rng = 23
+
+# Function to run after each iteration (prints the progress of optimization)
+ga_out_fun = @optim_best_output
+
+# Do we use parallel?
+ga_use_par = 0
+
+# Distance parameters
+dt_scale = 0
+dt_stat1d = 1
+dt_dirs = 1000
+
+# Do we make tree plots? No, because it is a fake example with no tree structure
+plot = 0
+movie = 0
+```
+
+Download the configuration file _input-test.txt_ from
+[here](tutorials/ex1/input-test.txt).
+
+
+##### Run
 
 To run BayesForest with this simplest example one needs only to type at the Matlab
 prompt:
 ```Matlab
 BayesForest('input-test.txt')
 ```
+
+This results in a figure showing the progress of optimization:
+
+[[tutorials/ex1/ga.png]]
+
+The top panel shows the distance value over the generations; the bottom panel shows
+so called 'Average distance' between individuals of the genetic algorithm (It is
+advised to keep it around 1.0, see [GA
+documentation](https://mathworks.com/help/gads/ga.html)).
+
+At the end of the optimization a figure pops up showing some data set 2D projections:
+
+[[tutorials/ex1/scatters.png]]
 

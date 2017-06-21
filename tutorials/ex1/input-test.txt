@@ -9,7 +9,7 @@
 #
 # Test Configuration file:
 #
-# Target director for the Self-Organizing Tree model
+# Target director
 target_dir = ./
 # Branch and Segment orders separately to extract from the structures
 branch = 2
@@ -49,7 +49,7 @@ ga_rng = 23
 ga_out_fun = @optim_best_output
 
 # Do we use parallel?
-ga_use_par = 1
+ga_use_par = 0
 
 # Distance parameters
 dt_scale = 0

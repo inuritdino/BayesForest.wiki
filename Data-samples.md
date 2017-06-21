@@ -28,7 +28,7 @@ figure;
 espoo.draw;
 ```
 
-Additionally, `import_qsm_data()` creates a file `tmp.mat` in the current directory,
-which is subsequently processed with `gen_scatter2()` to return Matlab objects
-containing scatters of this QSM, i.e. `bra` and `seg`. The `tmp.mat` can be deleted
-later by `delete('tmp.mat');`.
+Additionally, `import_qsm_data()` creates the file `tmp.mat` in the current
+directory, which is subsequently processed by `gen_scatter2()` to return Matlab
+objects containing scatters of this QSM, i.e. `bra` and `seg`. The file `tmp.mat` can
+be deleted later by `delete('tmp.mat');` or by any other means.
