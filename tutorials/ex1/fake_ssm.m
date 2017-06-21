@@ -1,4 +1,4 @@
-function Scatter = fake_ssm(x)
+function Scatter = fake_ssm(x,seed)
 % Fake SSM {B2,S1}-scatter generation. No tree structure produced.
 % USAGE:
 %   Scatter = fake_ssm(x)
@@ -14,29 +14,14 @@ function Scatter = fake_ssm(x)
 %
 % See also: rng, randn, rand
 
-% Remeber the RNG state to restore it once the data is generated
-s = rng;
-% Remember the RNG state for sanity check at the end
-state_before = s.State;
+% Fix RNG state
+if (nargin < 2)
+    rng(543);
+elseif (nargin == 2)
+    rng(seed);
+end
 
-% Fix the RNG to some number (same in all fake_ssm invokations) to be
-% consistent during the optimization.
-rng(15);
 % Generate the fake data
 Scatter = {x(3) + x(4)*randn(5,x(1)), x(5) + x(6)*randn(4,x(2))};
 
-% Restore the RNG state
-rng(s);
-
-% Get the RNG state again to check vs the state before the function call
-s = rng;
-state_after = s.State;
-
-% The sanity check for the state
-if(any(abs(state_before - state_after) > 1e-04))
-    idx = find(state_before ~= state_after);
-    disp(state_before(idx));
-    disp(state_after(idx));
-    disp('State is NOT OK');
-end
 end

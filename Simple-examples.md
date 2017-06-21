@@ -1,7 +1,7 @@
 We provide some simplest examples to start with. Usual runs of BayesForest are
 long. So these examples show the conceptual functionality.
 
-####### Notations
+###### Notations
 _w_ &mdash; topological order, starting with 0 for the trunk.
 
 _B_<sup><em>w</em></sup> &mdash; branch related features of the topological order
@@ -17,8 +17,8 @@ al., GigaScience](https://github.com/inuritdino/BayesForest/wiki/Home#id7).
 
 In this primitive example, we will load the QSM data sets _B_<sup>2</sup> and
 _S_<sup>1</sup> for [Espoo maple
-QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). Then, we
-will try to adjust/optimize parameters of the "SSM", which is a surrogate fake model,
+QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). Then,
+we will try to adjust/optimize parameters of the "SSM", which is a surrogate model,
 producing no morphological structure and modeling no real tree growth. This phony SSM
 just generates random data for _B_<sup>2</sup> and _S_<sup>1</sup>.
 
@@ -118,12 +118,15 @@ This results in a figure showing the progress of optimization:
 The top panel shows the distance value over the generations; the bottom panel shows
 so called 'Average distance' between individuals of the genetic algorithm (It is
 advised to keep it around 1.0, see [GA
-documentation](https://mathworks.com/help/gads/ga.html)).
+documentation](https://mathworks.com/help/gads/ga.html)). Additionally, one can
+_pause_ or _stop_ simulation using the corresponding buttons of the window.
 
 At the end of the optimization a figure pops up showing some 2D projections of the
 data sets:
 
 [[tutorials/ex1/scatters.png]]
+
+
 
 At the Matlab prompt the results get printed:
 ```
@@ -147,7 +150,8 @@ The output directory:
 
 Finally, BayesForest creates a folder with the results, which is named according to
 the format _day.month.year_hour.minute_ and which contains two figures above, original
-configuration file, and some other technical files.
+configuration file, and some other technical files that can be used for further
+processing of the results.
 
 #### Summary of Example 1
 
@@ -161,3 +165,30 @@ Run:
 ```Matlab
 BayesForest('input-test.txt')
 ```
+
+#### "Clones" generation
+
+Note that the configuration file had an option caled `ga_rng` that was set to
+23. This is done for reproducibility of the optimization and need not be fixed
+ultimately.
+
+Importantly, for consistency in optimization process the random number generator seed
+value **must** be fixed for SSM when used in the optimization process. The
+optimization algorithm cannot optimize a function which is truly stochastic as it
+will get different/nonconsistent results for the **same** parameter set. To avoid
+this problem one must device an SSM function with possibility to fix the randomness
+of its output.
+
+For example, in our `fake_ssm` case we have set the random seed as:
+```Matlab
+rng(543);
+```
+in the body of the function.
+
+The SSM function should have a possibility to release the fixed seed and to generate
+outputs for different (random) seeds. _Random_/_shuffled_ random generator seeds
+could be used.  This ascertains that SSM gets different outcomes for different
+seeds. These outcomes we call _clonal_...
+
+
+
