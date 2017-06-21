@@ -9,7 +9,7 @@ point density on the surface of the trunk (at the level of the scanner) for a si
 scan around 2-5 points per square centimeter. The QSM of the subject maple tree
 consists of 19,000 cylinders approximating 3,078 branches.
 
-[[images/espoo.tif]]
+[[images/qsm/espoo.jpg]]
 
 The data sets for this QSM: [Branching](qsm/espoo/EspooBraData.txt)
 (_EspooBraData.txt_) and [Segment](qsm/espoo/EspooSegData.txt) (_EspooSegData.txt_)
