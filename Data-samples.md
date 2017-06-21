@@ -1,5 +1,3 @@
-We provide for several data/QSM samples.
-
 #### "Espoo" maple
 
 Espoo maple was measured in Norway in leaf-off conditions and the system consisted of
@@ -13,9 +11,10 @@ consists of 19,000 cylinders approximating 3,078 branches.
 
 [[images/qsm/espoo.tif]]
 
-The data sets for this QSM: [Branching](qsm/espoo/EspooBraData.txt) and
-[Segment](qsm/espoo/EspooSegData.txt) features. One can import these features into
-Matlab using the followingBayesForest commands:
+The data sets for this QSM: [Branching](qsm/espoo/EspooBraData.txt)
+(_EspooBraData.txt_) and [Segment](qsm/espoo/EspooSegData.txt) (_EspooSegData.txt_)
+features. One can import these features into Matlab using the followingBayesForest
+commands:
 
 ```matlab
 espoo = import_qsm_data('EspooBraData.txt','EspooSegData.txt','tmp.mat');
