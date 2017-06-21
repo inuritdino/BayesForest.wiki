@@ -11,7 +11,7 @@ long. So these examples show the conceptual functionality.
 
 For example at the Matlab prompt:
 
-```bash
+```matlab
 BayesForest('input-test.txt')
 ```
 and comments in the _input-test.txt_ file:
