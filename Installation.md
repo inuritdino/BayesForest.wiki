@@ -7,6 +7,6 @@ Copy (clone or
 of the [BayesForest](https://github.com/inuritdino/BayesForest) repository in a
 folder under [the Matlab
 path](https://mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). BayesForest
-is ready to be used.
+is ready to use.
 
 
