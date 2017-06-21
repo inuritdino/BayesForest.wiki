@@ -1,0 +1,61 @@
+# =============================================================================
+# A simple example of the BayesForest Toolbox procedures.
+# It uses a fake noisy "SSM" model without any real model behind it and, hence,
+# no structure at all.
+# It is served to demonstrate the capabilities of the Toolbox and is really fast
+# compared to any real example which involves simulation of the real tree model.
+# ==============================================================================
+#
+#
+# Test Configuration file:
+#
+# Target director for the Self-Organizing Tree model
+target_dir = ./
+# Branch and Segment orders separately to extract from the structures
+branch = 2
+segment = 1
+# The Bra and Seg related tables of the target QSM
+qsm_cyl_table = EspooSegData.txt
+qsm_br_table = EspooBraData.txt
+# Do not merge the orders for the tables (it does not make any difference since
+# we have one order for each table).
+qsm_merge = 0
+
+# The fake Gaussian based data generator ("SSM") with 6 parameters to optimize:
+# mean, std and sample size for the Bra table and similarly for the Seg table.
+# See the `fake_ssm` for details
+ssm_fun = @(x)fake_ssm(x)
+
+# Global parameter ranges for the optimization
+#          1    2     3    4      5    6 
+ga_lb =  100  100 -50.0  0.0 -100.0  0.0
+ga_ub =  1000 1000 50.0 50.0  100.0 20.0 
+
+# Starting ranges (could be omitted, then generated from the global)
+ga_init_lb = 200 400 10.0 10 -40 10
+ga_init_ub = 210 430 20.0 30  40 15
+# Integer parameters
+ga_int_con = 1,2
+
+# GA parameters
+ga_pop_size = 20
+ga_gens = 10
+ga_stall = 3
+ga_elite = 5
+# Fix the RNG seed for reproducible research
+ga_rng = 23
+
+# Function to run after each iteration (prints the progress of optimization)
+ga_out_fun = @optim_best_output
+
+# Do we use parallel?
+ga_use_par = 1
+
+# Distance parameters
+dt_scale = 0
+dt_stat1d = 1
+dt_dirs = 1000
+
+# Do we make tree plots? No, because it is a fake example with no tree structure
+plot = 0
+movie = 0
