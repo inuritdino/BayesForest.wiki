@@ -30,7 +30,7 @@ _B_<sup><em>w</em></sup> &mdash; branch features of the topological order _w_.
 
 _S_<sup><em>w</em></sup> &mdash; segment features of the topological order _w_.
 
-### Example 1
+### Example 1<a name="ex1"></a>
 
 In this primitive example, we will load the QSM data sets _B_<sup>2</sup> and
 _S_<sup>1</sup> for [Espoo maple
@@ -44,7 +44,7 @@ data set (i.e. _S_<sup>1</sup> and _B_<sup>2</sup>); the other four are mean and
 standard deviation for Gaussian noise data for two data sets.
 
 The function that generates the phony data sets to be compared with the real Espoo
-tree scatters is essentially one-liner:
+tree scatters is essentially a one-liner:
 ```Matlab
 function Scatter = fake_ssm(x)
 
