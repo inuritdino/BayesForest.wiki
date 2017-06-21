@@ -64,7 +64,8 @@ Stage B is an iterative optimization process, thus it is a cycle, in which:
 
 - SSM is simulated for a given parameter set;
 - structural data sets <em>U<sub>m</sub></em> are extracted from SSM;
-- comparison is done between <em>U<sub>d</sub></em> and <em>U<sub>m</sub></em> by means of the distance;
+- comparison is done between <em>U<sub>d</sub></em> and 
+<em>U<sub>m</sub></em> by means of the distance;
 - SSM parameters are adjusted and the cycle is repeated.
 
 The optimization algorithm makes sure that the distance *decreases* in each iteration
@@ -79,23 +80,23 @@ different random sequences used in the SSM simulation.
 
 <a name="id1">[1]</a> Raumonen P, Kaasalainen M, Åkerblom M, Kaasalainen S, Kaartinen
 H, Vastaranta M, et al. Fast Automatic Precision Tree Models from Terrestrial Laser
-Scanner Data. Remote Sensing. 2013;5:491-520.
+Scanner Data. _Remote Sensing_. 2013;5:491-520.
 
 <a name="id2">[2]</a> Calders K, Newnham G, Burt A, Murphy S, Raumonen P, Herold M,
 et al. Nondestructive estimates of above-ground biomass using terrestrial laser
-scanning. Methods in Ecol Evol. 2015;6:198-208.
+scanning. _Methods in Ecol Evol_. 2015;6:198-208.
 
 [3] Hackenberg J, Spiecker H, Calders K, Disney M, Raumonen P. SimpleTree - an
 efficient open source tool to build tree models from TLS
-clouds. Forests. 2015;6:4245-4294.
+clouds. _Forests_. 2015;6:4245-4294.
 
 [4] Kaasalainen S, Krooks A, Liski J, Raumonen P, Kaartinen H, Kaasalainen M, et
 al. Change Detection of Tree Biomass with Terrestrial Laser Scanning and Quantitative
-Structure Modeling. Remote Sensing. 2014;6:3906-3922.
+Structure Modeling. _Remote Sensing_. 2014;6:3906-3922.
 
 [5] Raumonen P, Casella E, Calders K, Murphy S, Åkerblom M, Kaasalainen
-M. Massive-scale Tree Modelling from TLS Data. ISPRS Annals of the Photogrammetry,
-Remote Sensing and Spatial Information Sciences. 2015;II-3/W4:189-196.
+M. Massive-scale Tree Modelling from TLS Data. _ISPRS Annals of the Photogrammetry,
+Remote Sensing and Spatial Information Sciences_. 2015;II-3/W4:189-196.
 
 <a name="id6">[6]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
 Mikko Kaasalainen, Data-based stochastic modeling of tree growth and structure
