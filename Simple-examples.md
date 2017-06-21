@@ -164,3 +164,15 @@ Finally, BayesForest creates a folder with the results, which is named according
 the format _day.month.year_hour.minute_ and which contains two figures above, original
 configuration file, and some other technical files.
 
+#### Summary of Example 1
+
+Make sure in the current directory you have:
+- [fake_ssm.m](tutorials/ex1/fake_ssm.m)
+- [EspooSegData.txt](qsm/espoo/EspooSegData.txt)
+- [EspooBraData.txt](qsm/espoo/EspooBraData.txt)
+- [input-test.txt](tutorials/ex1/input-test.txt)
+
+Run:
+```Matlab
+BayesForest('input-test.txt')
+```
