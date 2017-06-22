@@ -133,13 +133,13 @@ At the Matlab prompt the results get printed:
 Optimization terminated: maximum number of generations exceeded.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % The problem type was: integerconstraints
-% The best point found: 215
-% The best point found: 580
-% The best point found: 17.0077
-% The best point found: 33.2839
-% The best point found: 1.0005
-% The best point found: 14.0118
-% The fitness at the best point: 0.248039
+% The best point found: 219
+% The best point found: 586
+% The best point found: 26.6121
+% The best point found: 35.3127
+% The best point found: 1.82749
+% The best point found: 13.5156
+% The fitness at the best point: 0.235564
 % I have stopped because: 0 =>
 % Optimization terminated: maximum number of generations exceeded.
 % The number of generations was : 10
@@ -192,3 +192,19 @@ seeds. These outcomes we call _clonal_...
 
 
 
+## Example 2
+
+In this example, we will load the data sets _U_<sub>d</sub> of the [Espoo maple
+QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). The
+SSM function will load the data set (only _B_<sup>2</sup> and _S_<sup>1</sup>) and
+add noise to them. The noise parameters (4 in total) that are being optimized: two
+normalized factors for the mean displacements from the original data and two standard
+deviations.
+
+Note that we take our QSM data as a basis for the SSM simulation. So the parameters
+should have a general tendency towards zero (if they are zero there will be a perfect
+match). On the other hand, the normalized mean displacement parameters are fixed for
+all features within a data set. This creates an tension towards the opposite end,
+because not all features are distributed equally (they are not normalized). Thus, the
+genetic algorithm never reaches zero, because barely decreasing towards zero does not
+decrease the distance (although, just setting them to zero would produce the minimum).
