@@ -215,7 +215,7 @@ not decrease the distance and the steps towards zero are not considered as very
 important improvements, although, just setting the parameters to zero would produce
 the minimum of the distance.
 
-Surely the best parameter values are around zero.
+Surely the best parameter values are around zero:
 ```Matlab
 % The best point found: -0.0465508
 % The best point found: 0.0261472
@@ -236,11 +236,11 @@ of the plot below:
 
 The Average distance is about 1.0, which is a good amount of diversity for the
 genetic algorithm (GA). See the discussion on _population diversity_ at the Matlab GA
-[website](https://mathworks.com/help/gads/population-diversity.html)
+[website](https://mathworks.com/help/gads/population-diversity.html).
 
 #### Run Example 2
 
-Download:
+Download into a folder:
 - Espoo QSM data:
     - [EspooSegData.txt](qsm/espoo/EspooSegData.txt)
     - [EspooBraData.txt](qsm/espoo/EspooBraData.txt)
