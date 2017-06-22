@@ -1,5 +1,8 @@
 ###### [[BayesForest Overview|Home]]
 ###### [[Installation | Installation]]
 ###### [[Toolbox Interface | Interface]]
-###### [[Simple examples | Simple examples]]
+###### [[Tutorial | Simple examples]]
+&ndash; [Example 1](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-1)
+&ndash; [Example 2](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-2)
 ###### [[QSM samples | Data samples]]
+&ndash; [Espoo maple](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple)

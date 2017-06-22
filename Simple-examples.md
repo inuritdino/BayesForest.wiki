@@ -197,14 +197,30 @@ seeds. These outcomes we call _clonal_...
 In this example, we will load the data sets _U_<sub>d</sub> of the [Espoo maple
 QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). The
 SSM function will load the data set (only _B_<sup>2</sup> and _S_<sup>1</sup>) and
-add noise to them. The noise parameters (4 in total) that are being optimized: two
+add noise to them. The noise parameters (4 in total) to be optimized are: two
 normalized factors for the mean displacements from the original data and two standard
-deviations.
+deviations (noise amplitudes).
 
 Note that we take our QSM data as a basis for the SSM simulation. So the parameters
-should have a general tendency towards zero (if they are zero there will be a perfect
+should have a general tendency towards zero (if they are zero there is a perfect
 match). On the other hand, the normalized mean displacement parameters are fixed for
-all features within a data set. This creates an tension towards the opposite end,
-because not all features are distributed equally (they are not normalized). Thus, the
-genetic algorithm never reaches zero, because barely decreasing towards zero does not
-decrease the distance (although, just setting them to zero would produce the minimum).
+all features within a data set. This creates a tension towards the opposite end,
+because not all the features are distributed equally (they are not normalized). Thus,
+the genetic algorithm does not reach zero. Since barely decreasing towards zero does
+not decrease the distance and the steps towards zero are not considered as very
+important improvements, although, just setting the parameters to zero would produce
+the minimum of the distance.
+
+Surely the best parameter values are around zero.
+```Matlab
+% The best point found: -0.0465508
+% The best point found: 0.0261472
+% The best point found: -0.0419142
+% The best point found: 0.965958
+% The fitness at the best point: 0.0274339
+```
+
+Also the scatters look much closer to the data distributions:
+
+[[tutorials/ex2/scatters.png]]
+
