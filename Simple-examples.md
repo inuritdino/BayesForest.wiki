@@ -125,7 +125,7 @@ _pause_ or _stop_ simulation using the corresponding buttons of the window.
 
 At the end of the optimization a figure pops up showing some 2D projections of the
 data sets:
-
+<a name="scatters-ex-1" />
 [[tutorials/ex1/scatters.png]]
 
 
@@ -224,7 +224,8 @@ Surely the best parameter values are around zero.
 % The fitness at the best point: 0.0274339
 ```
 
-Also the scatters look much closer to the data distributions:
+Also the scatters look much closer to the data distributions than we saw in the
+[Example 1](#scatters-ex-1):
 
 [[tutorials/ex2/scatters.png]]
 
