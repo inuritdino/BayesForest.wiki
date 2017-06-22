@@ -196,6 +196,8 @@ seeds. These outcomes we call _clonal_...
 
 ## Example 2
 
+(Skip to [How to run Example 2](#run-example2))
+
 In this example, we will load the data sets _U_<sub>d</sub> of the [Espoo maple
 QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). The
 SSM function will load the data set (only _B_<sup>2</sup> and _S_<sup>1</sup>) and
@@ -234,3 +236,20 @@ of the plot below:
 The Average distance is about 1.0, which is a good amount of diversity for the
 genetic algorithm (GA). See the discussion on _population diversity_ at the Matlab GA
 [website](https://mathworks.com/help/gads/population-diversity.html)
+
+#### Run Example 2
+
+Download:
+- Espoo QSM data:
+    - [EspooSegData.txt](qsm/espoo/EspooSegData.txt)
+    - [EspooBraData.txt](qsm/espoo/EspooBraData.txt)
+- SSM function, [ssm_from_qsm.m](tutorials/ex2/ssm_from_qsm.m)
+- Extracted _B_<sup>2</sup> and _S_<sup>1</sup> data sets used by `ssm_from_qsm.m`
+    - [test2-B2.dat](tutorials/ex2/test2-B2.dat)
+    - [test2-S1.dat](tutorials/ex2/test2-S1.dat)
+- Configuration file [input-test2.txt](tutorial/ex2/input-test2.txt)
+
+Run at the Matlab prompt:
+```Matlab
+BayesForest('input-test2.txt')
+```
