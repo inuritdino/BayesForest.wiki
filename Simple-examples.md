@@ -224,3 +224,11 @@ Also the scatters look much closer to the data distributions:
 
 [[tutorials/ex2/scatters.png]]
 
+Finally, note the _population diversity_ of this optimization run at the bottom panel
+of the plot below:
+
+[[tutorials/ex2/ga.png]]
+
+The Average distance is about 1.0, which is a good amount of diversity for the
+genetic algorithm (GA). See the discussion on _population diversity_ at the Matlab GA
+[website](https://mathworks.com/help/gads/population-diversity.html)
