@@ -196,7 +196,7 @@ seeds. These outcomes we call _clonal_...
 
 ## Example 2
 
-(Skip to [How to run Example 2](#run-example2))
+(Skip to [How to run Example 2](#run-example-2))
 
 In this example, we will load the data sets _U_<sub>d</sub> of the [Espoo maple
 QSM](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple). The
