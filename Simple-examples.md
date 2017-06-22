@@ -247,7 +247,7 @@ Download:
 - Extracted _B_<sup>2</sup> and _S_<sup>1</sup> data sets used by `ssm_from_qsm.m`
     - [test2-B2.dat](tutorials/ex2/test2-B2.dat)
     - [test2-S1.dat](tutorials/ex2/test2-S1.dat)
-- Configuration file [input-test2.txt](tutorial/ex2/input-test2.txt)
+- Configuration file [input-test2.txt](tutorials/ex2/input-test2.txt)
 
 Run at the Matlab prompt:
 ```Matlab
