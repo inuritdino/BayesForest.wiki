@@ -8,7 +8,7 @@
 - [Example 1](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-1)
 - [Example 2](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-2)  
 
-**[[User guide (custom configuration) | User guide]]**  
+**[[User guide | User guide]]**  
 - [QSM](https://github.com/inuritdino/BayesForest/wiki/User-guide#qsm)
 - [SSM](https://github.com/inuritdino/BayesForest/wiki/User-guide#ssm)
 - [Distance](https://github.com/inuritdino/BayesForest/wiki/User-guide#distance)
