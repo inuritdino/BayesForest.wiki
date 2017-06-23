@@ -24,9 +24,10 @@ Below an excerpt from a sample configuration file is shown:
 # Target directory, the below statement is processed by the BayesForest
 target_dir = ./
 ```
+-----
 
-Other functions and tools from the BayesForest Toolbox can be used independently. In
-this case, it is better to consult the corresponding function's help pages using:
+Functions and tools from the BayesForest Toolbox can be used independently. In this
+case, it is better to consult the corresponding function's help pages using:
 
 ```Matlab
 help import_qsm_data
@@ -38,4 +39,18 @@ doc import_qsm_data
 
 The above will print help pages of the function `import_qsm_data`.
 
-`help BayesForest` is a good introduction to the Toolbox.
+-----
+
+`help BayesForest` is a good introduction to the Toolbox (follow links to other help
+pages at the bottom). BayesForest is exhaustively documented.
+
+It is also advisable to consult BayesForest publications:
+
+a. Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen, Mikko Kaasalainen,
+Bayes Forest: a data-intensive generator of morphological tree clones, _GigaScience_,
+**in press**.
+
+b. Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen, Mikko Kaasalainen,
+Data-based stochastic modeling of tree growth and structure formation, _Silva
+Fennica_, **50**, 2016.
+
