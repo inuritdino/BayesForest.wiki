@@ -6,3 +6,4 @@
 - [Example 2](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-2)
 ###### [[QSM samples | Data samples]]
 - [Espoo maple](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple)
+- [Ruotsinkylä pines](https://github.com/inuritdino/BayesForest/wiki/Data-samples#ruotsinkyla)

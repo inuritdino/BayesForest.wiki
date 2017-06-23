@@ -33,7 +33,7 @@ directory, which is subsequently processed by `gen_scatter2()` to return Matlab
 objects containing scatters of this QSM, i.e. `bra` and `seg`. The file `tmp.mat` can
 be deleted later by `delete('tmp.mat');` or by any other means.
 
-#### Ruotsinkylä pine trees
+#### <a name="ruotsinkyla" />"Ruotsinkylä pine trees
 
 This plot of pine trees was measured near Ruotsinkylä, Finland. The plot contains six
 pine trees. The structural characteristics of the QSM reconstruction were saved in
