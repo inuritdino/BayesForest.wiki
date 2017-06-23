@@ -178,7 +178,7 @@ Importantly, for consistency in optimization process the random number generator
 value **must** be fixed for SSM when used in the optimization process. The
 optimization algorithm cannot optimize a function which is truly stochastic as it
 will get different/nonconsistent results for the **same** parameter set. To avoid
-this problem one must device an SSM function with possibility to fix the randomness
+this problem one must devise an SSM function with possibility to fix the randomness
 of its output.
 
 For example, in our `fake_ssm` case we have set the random seed as:

@@ -1,4 +1,4 @@
-[[images/bf_overview.jpg]]
+<a name="overview-image" />[[images/bf_overview.jpg]]
 
 ## BayesForest: a data-driven generator of clonal tree morphologies
 
