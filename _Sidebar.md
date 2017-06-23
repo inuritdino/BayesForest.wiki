@@ -1,6 +1,6 @@
-**[[BayesForest Overview|Home]]**
-**[[Installation | Installation]]**
-**[[Toolbox Interface | Interface]]**
+**[[BayesForest Overview|Home]]**  
+**[[Installation | Installation]]**  
+**[[Toolbox Interface | Interface]]**  
 ###### [[Tutorial | Simple examples]]
 - [Example 1](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-1)
 - [Example 2](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-2)
