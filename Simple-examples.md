@@ -118,7 +118,7 @@ This results in a figure showing the progress of optimization:
 [[tutorials/ex1/ga.png]]
 
 The top panel shows the distance value over the generations; the bottom panel shows
-so called 'Average distance' between individuals of the genetic algorithm (It is
+so called 'Average distance' between individuals of the genetic algorithm, GA (it is
 advised to keep it around 1.0, see [GA
 documentation](https://mathworks.com/help/gads/ga.html)). Additionally, one can
 _pause_ or _stop_ simulation using the corresponding buttons of the window.
@@ -207,13 +207,12 @@ deviations (noise amplitudes).
 
 Note that we take our QSM data as a basis for the SSM simulation. So the parameters
 should have a general tendency towards zero (if they are zero there is a perfect
-match). On the other hand, the normalized mean displacement parameters are fixed for
-all features within a data set. This creates a tension towards the opposite end,
-because not all the features are distributed equally (they are not normalized). Thus,
-the genetic algorithm does not reach zero. Since barely decreasing towards zero does
-not decrease the distance and the steps towards zero are not considered as very
-important improvements, although, just setting the parameters to zero would produce
-the minimum of the distance.
+parametric match with accuracy of stochastic discrepancies). On the other hand, the
+normalized mean displacement parameters are fixed for all features within a data
+set. This creates a tension towards the opposite end, because not all the features
+are distributed equally (they are not normalized). Thus, the genetic algorithm does
+not reach zero. Since barely decreasing towards zero does not decrease the distance
+and the steps towards zero are not considered as very important improvements.
 
 Surely the best parameter values are around zero:
 ```Matlab

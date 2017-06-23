@@ -3,7 +3,7 @@
 ## BayesForest: a data-driven generator of clonal tree morphologies
 
 BayesForest is an algorithm for realistic modeling of _morphological tree
-clones_. Here the morphological clones are defined as trees similar (and not the
+clones_. Here the morphological clones are defined as trees similar (and _not_ the
 same) at the tree-level structure with varying fine-scale structural detail.
 
 The BayesForest algorithm is composed of several sub-algorithms ultimately connected
@@ -18,9 +18,9 @@ handling necessary data, and facilitating tree morphology exploration.
 
 BayesForest produces clonal tree morphologies by iteratively minimizing a "distance"
 between empirical distributions of structural features of DATA and MODEL trees by
-varying parameters of the MODEL. The resulting best-fit MODEL tree has "optimal"
-parameter values that generate trees _statistically_ similar to the DATA tree, but
-not exact copies of each other.
+varying parameters of the (stochastic) MODEL. The resulting best-fit MODEL tree has
+"optimal" parameter values that generate trees _statistically_ similar to the DATA
+tree, but not exact copies of each other.
 
 ### Main constituents
 

@@ -32,3 +32,22 @@ Additionally, `import_qsm_data()` creates the file `tmp.mat` in the current
 directory, which is subsequently processed by `gen_scatter2()` to return Matlab
 objects containing scatters of this QSM, i.e. `bra` and `seg`. The file `tmp.mat` can
 be deleted later by `delete('tmp.mat');` or by any other means.
+
+#### Ruotsinkylä pine trees
+
+This plot of pine trees was measured near Ruotsinkylä, Finland. The plot contains six
+pine trees. The structural characteristics of the QSM reconstruction were saved in
+`.mat` files and can be accessed directly via `gen_scatter2` command:
+
+```Matlab
+[bra, seg, qsm_tree] = gen_scatter2('qsm_X.mat');
+```
+where `qsm_X.mat` is one of the following:
+- [Pine 1](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree1_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree1_model1.mat))
+- [Pine 2](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree2_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree2_model1.mat))
+- [Pine 3](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree3_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree3_model1.mat))
+- [Pine 4](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree4_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree4_model1.mat))
+- [Pine 5](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree5_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree5_model1.mat))
+- [Pine 6](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree6_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree6_model1.mat))
+  
+
