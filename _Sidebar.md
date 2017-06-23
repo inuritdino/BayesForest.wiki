@@ -3,6 +3,7 @@
 **[[Installation | Installation]]**  
 
 **[[Toolbox Interface | Interface]]**  
+- [Help](https://github.com/inuritdino/BayesForest/wiki/Interface#help)
 
 **[[Tutorial | Simple examples]]**  
 - [Example 1](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-1)

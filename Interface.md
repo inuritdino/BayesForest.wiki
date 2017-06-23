@@ -41,10 +41,13 @@ The above will print help pages of the function `import_qsm_data`.
 
 -----
 
-`help BayesForest` is a good introduction to the Toolbox (follow links to other help
-pages at the bottom). BayesForest is exhaustively documented.
+<a name="help" />
 
-It is also advisable to consult BayesForest publications:
+Along with this Wiki the help pages of Matlab is a good source for instruction.  Use
+`help BayesForest` to start with the Toolbox (follow links to other help pages at the
+bottom). BayesForest is exhaustively documented.
+
+It is also advisable to consult BayesForest (open) publications:
 
 a. Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen, Mikko Kaasalainen,
 Bayes Forest: a data-intensive generator of morphological tree clones, _GigaScience_,
