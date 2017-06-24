@@ -54,5 +54,5 @@ For example, for Pine 5, 3, and 1 after loading the data with `gen_scatter2`,
 `qsm_tree.draw` for each of the pine trees on the same figure will produce the
 following figure:
 
-[[qsm/ruotsinkyla/pines.jpg]]
+[[qsm/ruotsinkyla/pines.png]]
 
