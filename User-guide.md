@@ -285,7 +285,7 @@ Example:
 ```
 
 First goes the header, which specifies the Branch and Segment data codenames (exactly
-like in `gen_scatter2`) only once in the beginning of the file.
+like in `gen_scatter2`), only once in the beginning of the file.
 
 Next goes the order information as `# order w`, where `w` is the order value.
 
@@ -305,7 +305,8 @@ the same radius as it composes the very first branch of this order).
 
 See
 [Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
-and [Native format processing](#native-format-processing-advanced-features).
+and [Native format processing](#native-format-processing-advanced-features) for the
+terminology and codenames description, respectively.
 
 ## Distance
 
