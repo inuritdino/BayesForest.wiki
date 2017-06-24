@@ -142,7 +142,7 @@ configuration options can be on).
 One can also use the existing vehicle of function `gen_scatter2` to produce new
 combinations of basic relations and new features from the native QSM format. Note
 that _all_ geometrical and topological features are encoded in the basic
-relations. Thus, all possible combinations and derived features can be achieved.
+relations. Thus, all possible combinations of the derived features can be achieved.
 
 Use `help gen_scatter2` to proceed this way and add new features in the _Branch_ and
 _Segment_ `struct`'s.

@@ -50,4 +50,9 @@ where `qsm_X.mat` is one of the following:
 - [Pine 5](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree5_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree5_model1.mat))
 - [Pine 6](https://github.com/inuritdino/SFennica-Lignum-SSM/blob/master/qsm-library/pine_Ruotsinkyla_tree6_model1.mat) ([direct link](https://raw.githubusercontent.com/inuritdino/SFennica-Lignum-SSM/master/qsm-library/pine_Ruotsinkyla_tree6_model1.mat))
   
+For example, for Pine 5, 3, and 1 after loading the data with `gen_scatter2`,
+`qsm_tree.draw` for each of the pine trees on the same figure will produce the
+following figure:
+
+[[qsm/ruotsinkyla/pines.jpg]]
 
