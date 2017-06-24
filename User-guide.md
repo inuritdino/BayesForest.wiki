@@ -253,7 +253,7 @@ The two LPFG models suitable for use with `ssm_lpfg2` are
 [Self-organizing tree](https://github.com/inuritdino/SOT) growth model. These models
 can be used to develop custom models that are to be consistent with BayesForest.
 
-###### Data format
+#### Data format
 
 The LPFG models mentioned above use a specific scheme for generating the data. This
 format is understood further by BayesForest `read_scatter_dat2` function. Remember
@@ -283,7 +283,6 @@ Example:
 0.0367957 0.411766 110.257 92.6963
 0.0367437 0.634008 -0.530325 -9.53711
 ```
-
 
 First goes the header, which specifies the Branch and Segment data codenames (exactly
 like in `gen_scatter2`) only once in the beginning of the file.
