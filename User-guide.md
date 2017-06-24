@@ -242,10 +242,71 @@ The configuration option to specify the function is `ssm_fun` (see `help
 bf_process_input`).
 
 An example of such function is `ssm_lpfg2` function that simulates an external (to
-Matlab) system, written in L+C and run in LPFG simulator (see VLAB or L-studio at
+Matlab) system, written in L+C and run in LPFG simulator, which is part of
+VLAB/L-studio software (see VLAB or L-studio at
 <http://algorithmicbotany.org/virtual_laboratory/>). External simulators are
 preferrable as Matlab is quite slow in simulating tree growth, which takes up
 resources exponentially. See `help ssm_lpfg2` for details.
+
+The two LPFG models suitable for use with `ssm_lpfg2` are
+[LIGNUM](https://github.com/inuritdino/LPFG-LIGNUM2) pine tree growth model and
+[Self-organizing tree](https://github.com/inuritdino/SOT) growth model. These models
+can be used to develop custom models that are to be consistent with BayesForest.
+
+###### Data format
+
+The LPFG models mentioned above use a specific scheme for generating the data. This
+format is understood further by BayesForest `read_scatter_dat2` function. Remember
+`info` and `data` fields of the Branch and Segment related data sets being a result
+of `gen_scatter2` function? The data format the `read_scatter_dat2` understands is
+fully compatible with that.
+
+Example:
+```bash
+# Branch: bra az ltot rini lapar
+# Segment: rad len gamma zeta
+# order 0
+0.131615 0 0 0
+0.0670445 0.2 0 93.344
+0.067031 0.408526 -100.854 97.7182
+0.0667897 0.616695 122.648 64.2943
+
+
+# order 1
+14.8347 43.8704 7.97732 0.0400599 1.1938
+40.0978 166.237 5.55932 0.0256525 3.18263
+5.08404 83.8318 5.34703 0.0222212 3.38367
+
+
+0.0400599 0 0 0
+0.0388326 0.204462 -60.0237 16.4455
+0.0367957 0.411766 110.257 92.6963
+0.0367437 0.634008 -0.530325 -9.53711
+```
+
+
+First goes the header, which specifies the Branch and Segment data codenames (exactly
+like in `gen_scatter2`) only once in the beginning of the file.
+
+Next goes the order information as `# order w`, where `w` is the order value.
+
+Below the order directive go two types of the data sets: first &mdash; Branch, second
+&mdash; Segment. Note that for order 0 there is no Branch data.
+
+Also note two empty lines separating data sets (non-data statements, directives, may
+not be separated).
+
+Number of columns in a data set corresponds to the number of codenames specified in
+the header for this type of scatter data.
+
+For instance, the second segment of order 0 in the example above has radius 0.0670445
+m and length 0.2 m, the first branch of order 1 has branching angle of 14.8347 deg
+and its first segment radius 0.0400599 (note that the first segment of order 1 has
+the same radius as it composes the very first branch of this order).
+
+See
+[Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
+and [Native format processing](#native-format-processing-advanced-features).
 
 ## Distance
 
