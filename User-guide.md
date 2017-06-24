@@ -137,6 +137,51 @@ This way one can be sure that `gen_scatter2` understands the native format and
 produces the corresponding visual tree representation (`plot` and `movie`
 configuration options can be on).
 
+**Example**  
+One can easily produce/convert a tree structure into a representation
+within BayesForest using the basic relations. We will make a simple tree structure
+with 6 cylinders/segments.
+
+First, we need to make a segment table. The `import_qsm_data` describes the format
+as:
+> Radius | Len | Start (X,Y,Z) | Axis (X,Y,Z) | Parent | Extension | Seg Branch |
+
+So we make 6 segments (each row is specification of a segment) and save them in a file:
+```Matlab
+segment = [0.05 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0 2 1;
+	  	  0.03 1.0 0.0 0.0 1.0 0.0 0.0 1.0 1 0 1;
+		  0.03 0.7 0.0 0.0 1.0 0.25 0.25 0.25 1 0 1;
+		  0.03 0.7 0.0 0.0 1.0 -0.25 0.25 0.25 1 0 1;
+		  0.03 0.7 0.0 0.0 1.0 -0.25 -0.25 0.25 1 0 1;
+		  0.03 0.7 0.0 0.0 1.0 0.25 -0.25 0.25 1 0 1];
+dlmwrite('seg.dat',segment,' ');
+```
+
+In principle, we do not need branch information here. But for the sake of consistency
+`import_qsm_data` does not accept only segment data. Branch format is:
+> Br Order | Br Parent | Br Volume (not needed=0) | Br Length | Br Angle |
+
+So we make 5 branches (one vertical axis branch and four radial branches) and save them:
+```Matlab
+branch = [0 0 0 0.08 0;
+       	       1 1 0 0.03 45;
+	       1 1 0 0.03 45;
+	       1 1 0 0.03 45;
+	       1 1 0 0.03 45];
+dlmwrite('bra.dat',branch,' ');
+```
+
+Finally, import these data and plot the resulting tree structure:
+```Matlab
+tr = import_qsm_data('bra.dat','seg.dat');
+tr.draw;
+```
+This will create a figure with the tree and the mat file `qsm_out.mat` with the data
+for subsequent analysis with `gen_scatter2`:
+
+[[images/simple_structure.png]]
+
+
 ###### B. New features with native format
 
 One can also use the existing vehicle of function `gen_scatter2` to produce new
@@ -145,7 +190,7 @@ that _all_ geometrical and topological features are encoded in the basic
 relations. Thus, all possible combinations of the derived features can be achieved.
 
 Use `help gen_scatter2` to proceed this way and add new features in the _Branch_ and
-_Segment_ `struct`'s.
+_Segment_ `struct`'s (see `help gen_scatter2`).
 
 This way also ascertains that the tree visual structure is produced during
 BayesForest operation (`plot` and `movie` on).
