@@ -185,7 +185,11 @@ for subsequent analysis with `gen_scatter2`:
 
 [[images/simple_structure.png]]
 
-The same way _any_ tree structure can be encoded with the native basic relation format.
+The same way _any_ tree structure can be encoded with the native basic relation
+format. (Please, refer to
+[Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
+for explanation of the terminology.)
+
 
 ###### B. New features with native format
 

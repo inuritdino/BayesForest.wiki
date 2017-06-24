@@ -4,7 +4,24 @@ long. So these examples show the conceptual functionality.
 Jump to [Example 1](#example-1) or [Example 2](#example-2).
 
 ###### Notations
+
+Throughout these pages we maintain the following nomenclature:
+
+_segment_ &mdash; a basic structural unit composing branches of a tree. Usually,
+cylindrical.
+
+_branch_ &mdash; a unit of a tree composed of segments.
+
 _w_ &mdash; topological order, starting with 0 for the trunk.
+
+_parent_ &mdash; a unit the current unit originates from _topologically_, e.g. segment
+parent, branch parent. Parent is closer to the origin of a tree, i.e. the first segment.
+
+_extension_ &mdash; a segment originating from the current segment _inside_ a
+branch. Extension is a more distant unit than the current unit from the origin.
+
+_child_ &mdash; a segment/branch emanating from the current unit and giving the
+_next_ topological order.
 
 _B_<sup><em>w</em></sup> &mdash; branch related features of the topological order
 _w_.
@@ -253,3 +270,4 @@ Run at the Matlab prompt:
 ```Matlab
 BayesForest('input-test2.txt')
 ```
+
