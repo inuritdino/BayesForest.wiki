@@ -148,12 +148,14 @@ as:
 
 So we make 6 segments (each row is specification of a segment) and save them in a file:
 ```Matlab
-segment = [0.05 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0 2 1;
-	  	  0.03 1.0 0.0 0.0 1.0 0.0 0.0 1.0 1 0 1;
-		  0.03 0.7 0.0 0.0 1.0 0.25 0.25 0.25 1 0 1;
-		  0.03 0.7 0.0 0.0 1.0 -0.25 0.25 0.25 1 0 1;
-		  0.03 0.7 0.0 0.0 1.0 -0.25 -0.25 0.25 1 0 1;
-		  0.03 0.7 0.0 0.0 1.0 0.25 -0.25 0.25 1 0 1];
+segment = [
+0.05 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0 2 1;
+0.03 1.0 0.0 0.0 1.0 0.0 0.0 1.0 1 0 1;
+0.03 0.7 0.0 0.0 1.0 0.25 0.25 0.25 1 0 1;
+0.03 0.7 0.0 0.0 1.0 -0.25 0.25 0.25 1 0 1;
+0.03 0.7 0.0 0.0 1.0 -0.25 -0.25 0.25 1 0 1;
+0.03 0.7 0.0 0.0 1.0 0.25 -0.25 0.25 1 0 1
+];
 dlmwrite('seg.dat',segment,' ');
 ```
 
@@ -163,11 +165,13 @@ In principle, we do not need branch information here. But for the sake of consis
 
 So we make 5 branches (one vertical axis branch and four radial branches) and save them:
 ```Matlab
-branch = [0 0 0 0.08 0;
-       	       1 1 0 0.03 45;
-	       1 1 0 0.03 45;
-	       1 1 0 0.03 45;
-	       1 1 0 0.03 45];
+branch = [
+0 0 0 0.08 0;
+1 1 0 0.03 45;
+1 1 0 0.03 45;
+1 1 0 0.03 45;
+1 1 0 0.03 45
+];
 dlmwrite('bra.dat',branch,' ');
 ```
 
@@ -181,6 +185,7 @@ for subsequent analysis with `gen_scatter2`:
 
 [[images/simple_structure.png]]
 
+The same way _any_ tree structure can be encoded with the native basic relation format.
 
 ###### B. New features with native format
 
