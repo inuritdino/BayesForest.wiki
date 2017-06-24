@@ -207,7 +207,11 @@ BayesForest operation (`plot` and `movie` on).
 ###### C. Custom tables
 
 There is a possibility to use custom user-defined data by specifying a variable or a
-tabular file in the configuration file via the option `qsm_table`.
+tabular file in the configuration file via the option `qsm_table`. This option could
+be, for example, suitable if the options above do not fit user's needs. Additionally,
+this could be a good option, if [the conventional
+description](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
+of a tree in terms of branches with topological orders is not in use.
 
 See `help bf_process_input` for detail.
 
@@ -217,16 +221,43 @@ should be set to 0.
 
 One can use configuration option `qsm_tree` referring to a `tree` class variable in
 the Matlab workspace to use for QSM visual representation during optimization (`plot`
-and `movie` can be set to 1 in this case). Note that SSM must be producing a
-compatible tree-class structure to be visualized against QSM.
+and `movie` can be set to 1 in this case). There are many ways on producing a
+`tree`-class structure, e.g. using basic relation tables as in
+[A](#a-make-the-native-format-yourself) or using `tree` class directly. Note that SSM
+must be producing a compatible `tree`-class structure to be visualized against QSM.
 
+See also `help tree`.
 
 ## SSM
 
+SSM is an analytical/theoretical/heuristic/procedural model of the tree growth. The
+function that generates structural data sets _U_<sub>m</sub> must produce the
+scatters compatible with the `arrange_scatter` [output](#arranging-data-sets) for QSM
+or with [the custom user's data](#c-custom-tables).
 
+A user should write a function that takes as an input the array of parameters to be
+optimized and returns _U_<sub>m</sub>.
+
+The configuration option to specify the function is `ssm_fun` (see `help
+bf_process_input`).
+
+An example of such function is `ssm_lpfg2` function that simulates an external (to
+Matlab) system, written in L+C and run in LPFG simulator (see VLAB or L-studio at
+<http://algorithmicbotany.org/virtual_laboratory/>). External simulators are
+preferrable as Matlab is quite slow in simulating tree growth, which takes up
+resources exponentially. See `help ssm_lpfg2` for details.
 
 ## Distance
 
+The main distance function is `dt_distance`. During optimization `optim_avg_distance`
+is used to calculate average distances from multiple data sets when needed. The
+distance is described in [Potapov et
+al. GigaScience](https://github.com/inuritdino/BayesForest/wiki#id7). Consult `help
+dt_distance` for further reference.
+
 ## Optimization algorithm
 
-
+The user is able to control the behavior of the genetic algorithm (GA) using the
+configuration options starting with `ga_`. See `help bf_process_input` for more
+details. The GA options are described at the dedicated [Matlab
+pages](https://mathworks.com/help/gads/ga.html).
