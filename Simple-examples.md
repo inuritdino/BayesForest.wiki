@@ -3,7 +3,7 @@ long. So these examples show the conceptual functionality.
 
 Jump to [Example 1](#example-1) or [Example 2](#example-2).
 
-###### Notations
+## Notations
 
 Throughout these pages we maintain the following nomenclature:
 

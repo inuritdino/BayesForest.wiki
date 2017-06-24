@@ -6,6 +6,7 @@
 - [Help](https://github.com/inuritdino/BayesForest/wiki/Interface#help)
 
 **[[Tutorial | Simple examples]]**  
+- [Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
 - [Example 1](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-1)
 - [Example 2](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#example-2)  
 
