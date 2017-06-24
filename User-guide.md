@@ -44,6 +44,9 @@ relations can further be combined into various _advanced_ features, describing a
 in slightly more sophisticated manner. For example, branch curvature in space and
 tapering function of a branch.
 
+> The basic relations **can** describe any potential tree structure. Thus, they can
+>  be used in other applications/algorithms.
+
 The basic relations are usually shipped in a text file or mat file. If it is a text
 file `import_qsm_data` reads the file and transforms it to a mat file. The mat file
 contains the basic relations of the native format and can be processed further.
