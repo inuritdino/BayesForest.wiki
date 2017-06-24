@@ -100,7 +100,8 @@ Remote Sensing and Spatial Information Sciences_. 2015;II-3/W4:189-196.
 
 <a name="id6">[6]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
 Mikko Kaasalainen, Data-based stochastic modeling of tree growth and structure
-formation, _Silva Fennica_, **50**, 2016.
+formation, _Silva Fennica_, **50**,
+2016. [http://dx.doi.org/10.14214/sf.1413](http://dx.doi.org/10.14214/sf.1413)
 
 <a name="id7">[7]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
 Mikko Kaasalainen, Bayes Forest: a data-intensive generator of morphological tree

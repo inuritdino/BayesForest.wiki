@@ -48,6 +48,12 @@ The basic relations are usually shipped in a text file or mat file. If it is a t
 file `import_qsm_data` reads the file and transforms it to a mat file. The mat file
 contains the basic relations of the native format and can be processed further.
 
+For instance, in [Espoo
+maple](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple)
+example a text format with `import_qsm_data` is used and [Ruotsinkylä
+pines](https://github.com/inuritdino/BayesForest/wiki/Data-samples#ruotsinkyla)
+example uses the binary mat file.
+
 ###### Native format processing (advanced features)
 
 It was proposed to use two big data sets for _branch_ and _segment_ associated
@@ -79,6 +85,8 @@ Currently, the advanced features are:
     - angle between the current segment and its parent in horizontal projection, deg (`gamma`)
     - angle between the current segment and its parent in vertical projection, deg (`zeta`)
 
+See `help gen_scatter2` for detail.
+    
 ###### Arranging data sets
 
 BayesForest compares data tables one pair at a time to produce a distance value. The
@@ -104,12 +112,48 @@ See `help bf_process_input` for detail.
 
 #### 2. User-defined formats
 
-###### a. Custom tables
+Custom user's data can be defined in BayesForest. It is preferrable to use the native
+format and advanced features with `import_qsm_data` and `gen_scatter2` engines (see
+below [A](#a-make-the-native-format-yourself) and
+[B](#b-new-features-with-native-format). This way one can describe QSM of interest on
+the basic level as well as on the level of advanced features.
+
+Custom data is also supported (see [C](#c-custom-tables)). But no visual representation
+is made automatically this way (but user still can define visual a QSM object to plot).
+
+###### A. Make the native format yourself
+
+The native format is essentially a naming convention for the basic relations. It is
+augmented (for text file formats) with the rules for variable arrangement in tables.
+_It is an exhaustive list of geometrical and topological characteristics_. Thus, it
+can describe any real tree.
+
+If one describes QSM with this format after it was obtained by any means (not only
+TLS), BayesForest is able to utilize the data set in the subsequent analysis.
+
+Read about the text file format from `help import_qsm_data`.
+
+This way one can be sure that `gen_scatter2` understands the native format and
+produces the corresponding visual tree representation (`plot` and `movie`
+configuration options can be on).
+
+###### B. New features with native format
+
+One can also use the existing vehicle of function `gen_scatter2` to produce new
+combinations of basic relations and new features from the native QSM format. Note
+that _all_ geometrical and topological features are encoded in the basic
+relations. Thus, all possible combinations and derived features can be achieved.
+
+Use `help gen_scatter2` to proceed this way and add new features in the _Branch_ and
+_Segment_ `struct`'s.
+
+This way also ascertains that the tree visual structure is produced during
+BayesForest operation (`plot` and `movie` on).
+
+###### C. Custom tables
 
 There is a possibility to use custom user-defined data by specifying a variable or a
 tabular file in the configuration file via the option `qsm_table`.
-
-It is a user's responsibility to prepare SSM to be consistent with the data format chosen.
 
 See `help bf_process_input` for detail.
 
@@ -122,16 +166,10 @@ the Matlab workspace to use for QSM visual representation during optimization (`
 and `movie` can be set to 1 in this case). Note that SSM must be producing a
 compatible tree-class structure to be visualized against QSM.
 
-###### b. New features
-
-One can also use the existing vehicle of function `gen_scatter2` to produce new
-combinations of basic relations and new features from the native QSM format. Note
-that _all_ geometrical and topological features are encoded in the basic
-relations. Thus, all possible combinations and derived features can be achieved.
-
-Use `help gen_scatter2` to proceed this way.
 
 ## SSM
+
+
 
 ## Distance
 
