@@ -322,8 +322,9 @@ function via the configuration option `ssm_fun_best`. Usually it is a variant of
 function in `ssm_fun` that, besides usual simulation, produces a code for the output
 structure. Currently, the Multiscale Tree Graph (MTG) format is supported.
 
-The best-fit SSM (`ssm_fun_best`) should produce a file named _"out.mtg"_, which
-encodes the tree structure (function `read_mtg` understands the code).
+The best-fit SSM (configuration option `ssm_fun_best`) should produce a file named
+_"out.mtg"_, which encodes the tree structure (function `read_mtg` understands the
+code).
 
 The format:
 ```
@@ -338,11 +339,13 @@ is an indicator of topology of the segment: `/` the first segment of the tree, `
 a child of the parent segment CN, `<` an extention of a segment previously defined
 with either `/` or `CN+`. In the above example, segment 0 is the first segment,
 segment 4 is its extension, segment 1 is the 0's child, segment 2 is an extension of
-segment 1.
+segment 1. See
+[Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
+for details of terminology.
 
 The subsequent columns describe the geometry and some topology of the
 segment. Vectors go in parenthesis, like axis or start position. Here is the list of
-feature from left to right:
+features from left to right:
 
 - age: number of iteration the segment exist
 - order: topological order
@@ -362,7 +365,9 @@ feature from left to right:
 Use the following C++ snippets to include into your own LPFG model code or modify for
 your own purposes:
 - [cylinder/segment and branch classes](https://gist.github.com/inuritdino/4e46195c84e0ce2b97b44db3dbc04fde)
-- [MTG file writer](https://gist.github.com/inuritdino/b9a3dc5b63fc9a86897826feddd079ba)
+- [MTG file
+writer](https://gist.github.com/inuritdino/b9a3dc5b63fc9a86897826feddd079ba) using
+the cylinder class of the above Gist-snippet.
 
 See also: [A Multiscale Model of Plant Topological
 Structures](http://dx.doi.org/10.1006/jtbi.1997.0561) by C. Godin and Y. Caraglio.
