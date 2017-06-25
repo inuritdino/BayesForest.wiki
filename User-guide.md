@@ -249,10 +249,12 @@ Matlab) system, written in L+C and run in LPFG simulator, which is part of
 VLAB/L-studio software (see VLAB or L-studio at
 <http://algorithmicbotany.org/virtual_laboratory/>). External simulators are
 preferrable as Matlab is quite slow in simulating tree growth, which takes up
-resources exponentially. See `help ssm_lpfg2` for details.
+resources exponentially. LPFG is a good simulator with a wide range of modeling
+possibilities and compilable code that makes the models faster. See `help ssm_lpfg2`
+for details on how to set up a model in LPFG compatible with BayesForest.
 
-The two LPFG models suitable for use with `ssm_lpfg2` are
-[LIGNUM](https://github.com/inuritdino/LPFG-LIGNUM2) pine tree growth model and
+The two LPFG models developed in our group and suitable for the use with `ssm_lpfg2`
+are [LIGNUM](https://github.com/inuritdino/LPFG-LIGNUM2) pine tree growth model and
 [Self-organizing tree](https://github.com/inuritdino/SOT) growth model. These models
 can be used to develop custom models that are to be consistent with BayesForest.
 
@@ -310,6 +312,58 @@ See
 [Notations](https://github.com/inuritdino/BayesForest/wiki/Simple-examples#notations)
 and [Native format processing](#native-format-processing-advanced-features) for the
 terminology and codenames description, respectively.
+
+#### SSM tree
+
+The tree structure for visualization is used only when the best-fit SSM is found
+after all optimization routines are finished. Since producing and encoding the tree
+structure might be a long process, the user has an option to specify the best-fit SSM
+function via the configuration option `ssm_fun_best`. Usually it is a variant of the
+function in `ssm_fun` that, besides usual simulation, produces a code for the output
+structure. Currently, the Multiscale Tree Graph (MTG) format is supported.
+
+The best-fit SSM (`ssm_fun_best`) should produce a file named _"out.mtg"_, which
+encodes the tree structure (function `read_mtg` understands the code).
+
+The format:
+```
+/C0 1 0 0.459695 1.4964 (0,0,0) (0,0.459695,0) (0,1,0) 0 0 0 -1 4 (1) 0
+<C4 2 0 0.461133 1.05851 (0,0.459695,0) (-0.00606877,0.920222,-0.0228507) (-0.0131606,0.998685,-0.0495534) 0 0 0 0 5 () 0
+C0+C1 2 1 0.542425 0.745248 (0,0.459695,0) (-0.525203,0.324383,0.0087781) (-0.968251,-0.249457,0.0161831) 0 0 0 0 2 () 0
+<C2 2 1 0.542425 0.737447 (-0.525203,0.324383,0.0087781) (-1.05827,0.225519,0.0258918) (-0.982743,-0.182265,0.0315504) 0 0 0 1 3 () 0
+```
+
+First column &mdash; `xCN`, where `N` is a segment number (cylinder, hence `C`), `x`
+is an indicator of topology of the segment: `/` the first segment of the tree, `CN+`
+a child of the parent segment CN, `<` an extention of a segment previously defined
+with either `/` or `CN+`. In the above example, segment 0 is the first segment,
+segment 4 is its extension, segment 1 is the 0's child, segment 2 is an extension of
+segment 1.
+
+The subsequent columns describe the geometry and some topology of the
+segment. Vectors go in parenthesis, like axis or start position. Here is the list of
+feature from left to right:
+
+- age: number of iteration the segment exist
+- order: topological order
+- length
+- radius
+- start position: vector
+- end position: vector
+- axis: vector
+- free placeholder (historically, in Lignum model was initial foliage mass of the segmet)
+- free placeholder (historically, in Lignum model was current foliage mass)
+- free placeholder (historically, in Lignum model, was heartwood radius)
+- parent segment index
+- extension index
+- children list: vector of indices
+- logical: if the segment deleted during growth.
+
+Use the following C++ snippets to include into your own LPFG model code or modify for
+your own purposes:
+- [cylinder/segment and branch classes](https://gist.github.com/inuritdino/4e46195c84e0ce2b97b44db3dbc04fde)
+- [MTG file writer](https://gist.github.com/inuritdino/b9a3dc5b63fc9a86897826feddd079ba)
+
 
 ## Distance
 
