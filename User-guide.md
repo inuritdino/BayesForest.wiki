@@ -366,8 +366,8 @@ Use the following C++ snippets to include into your own LPFG model code or modif
 your own purposes:
 - [cylinder/segment and branch classes](https://gist.github.com/inuritdino/4e46195c84e0ce2b97b44db3dbc04fde)
 - [MTG file
-writer](https://gist.github.com/inuritdino/b9a3dc5b63fc9a86897826feddd079ba) using
-the cylinder class of the above Gist-snippet.
+writer](https://gist.github.com/inuritdino/b9a3dc5b63fc9a86897826feddd079ba) (uses
+the cylinder class of the above Gist-snippet).
 
 See also: [A Multiscale Model of Plant Topological
 Structures](http://dx.doi.org/10.1006/jtbi.1997.0561) by C. Godin and Y. Caraglio.
