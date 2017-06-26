@@ -6,10 +6,10 @@ A user might want to recall the [BayesForest
 outline](https://github.com/inuritdino/BayesForest/wiki). The main
 points of customization are (in descending order of relevance):
 
-- QSM and corresponding data sets _U_<sub>d</sub>
-- SSM and corresponding data sets _U_<sub>m</sub>
-- distance measure
-- optimization algorithm
+- [QSM](#qsm) and corresponding data sets _U_<sub>d</sub>
+- [SSM](#ssm) and corresponding data sets _U_<sub>m</sub>
+- [distance measure](#distance)
+- [optimization algorithm](#optimization-algorithm)
 
 Below we discuss each of the points. We note beforehand that QSM and SSM are,
 perhaps, the main target for user customization. Distance and optimization routine
