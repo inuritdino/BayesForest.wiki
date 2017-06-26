@@ -4,7 +4,7 @@ customization one could attain using default toolbox capabilities.
 
 A user might want to recall the [BayesForest
 outline](https://github.com/inuritdino/BayesForest/wiki). The main
-points of customization are (in descending order of relevance):
+points of customization are:
 
 - [QSM](#qsm) and corresponding data sets _U_<sub>d</sub>
 - [SSM](#ssm) and corresponding data sets _U_<sub>m</sub>
