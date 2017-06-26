@@ -32,8 +32,8 @@ The native (text) format in which BayesForest accepts _U_<sub>d</sub> data sets 
 result of a surface reconstruction from Terrestrial Laser Scanning (TLS) data
 described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1). This format is described
-in function `import_qsm_data` (see `help import_qsm_data`). The native format is
-specific to the algorithm described in [Raumonen et al., Rem Sens,
+in function `import_qsm_data` (see `help import_qsm_data`). The native format was
+developed for the algorithm described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1), which takes as an input
 TLS point cloud (real measurements) and produces QSM.
 
