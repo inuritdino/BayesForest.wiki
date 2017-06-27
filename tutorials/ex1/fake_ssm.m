@@ -14,6 +14,8 @@ function Scatter = fake_ssm(x,seed)
 %
 % See also: rng, randn, rand
 
+s = rng;% remember rng state
+
 % Fix RNG state
 if (nargin < 2)
     rng(543);
@@ -23,5 +25,7 @@ end
 
 % Generate the fake data
 Scatter = {x(3) + x(4)*randn(5,x(1)), x(5) + x(6)*randn(4,x(2))};
+
+rng(s);% restore the rng state
 
 end

@@ -10,6 +10,8 @@ function Scatter = ssm_from_qsm( x, seed )
 %   x(4) - amplitude of noise for S1 scatter
 % Scatter: the output scatter
 
+s = rng;% remember previous rng state
+
 % Fix the RNG seed to any number to reproduce the result during
 % optimization
 rng(56);
@@ -30,6 +32,12 @@ m2 = mean(Scatter{2},2);
 Scatter{1} = Scatter{1} + x(1).*repmat(m1,1,size(Scatter{1},2)) + x(2).*randn(size(Scatter{1}));
 Scatter{2} = Scatter{2} + x(3).*repmat(m2,1,size(Scatter{2},2)) + x(4).*randn(size(Scatter{2}));
 
+rng(s);% restore the rng state
+s1 = rng;
+% sanity check
+if (any(s1.State ~= s.State))
+    fprintf('State is not OK\n');
+end
 
 end
 
