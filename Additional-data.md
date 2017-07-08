@@ -1,6 +1,5 @@
 ### Optimization efficiency vs. number of data sets
 
-<a name="gigascience_rebuttal" />
 [[images/extra/gigascience_rebuttal_figure.jpg]]
 
 **Figure**: maximum (cross) and minimum (circles) deviations 
