@@ -23,3 +23,5 @@
 **[[QSM samples | Data samples]]**  
 - [Espoo maple](https://github.com/inuritdino/BayesForest/wiki/Data-samples#espoo-maple)
 - [Ruotsinkylä pines](https://github.com/inuritdino/BayesForest/wiki/Data-samples#ruotsinkyla)
+
+**[[Additional material | Additional data]]**
