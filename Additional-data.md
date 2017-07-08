@@ -39,5 +39,5 @@ Some morphological clones obtained during Espoo maple tree studies (see
 
 [[images/extra/trees-3d.jpg]]
 
-**Figure**: The Espoo maple is in the middle, the best-fit SSMs are named by date, 
-three clones per best-fit SSM. 
+**Figure**: The Espoo maple QSM is in the middle, the best-fit SSMs are named by date,
+each having three clones presented. 
