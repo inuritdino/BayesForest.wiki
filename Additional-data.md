@@ -31,3 +31,13 @@ To observe the increase one would need to increase the number
 of data sets even more. Thus, it is purely a characteristic 
 of the optimization routine.
 
+
+### Espoo maple tree virtual clones
+
+Some morphological clones obtained during Espoo maple tree studies (see 
+[Potapov et al., GigaScience](https://github.com/inuritdino/BayesForest/wiki#id7))
+
+[[images/extra/trees-3d.jpg]]
+
+**Figure**: The Espoo maple is in the middle, the best-fit SSMs are named by date, 
+three clones per best-fit SSM. 
