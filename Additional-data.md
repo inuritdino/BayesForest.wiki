@@ -3,7 +3,8 @@
 <a name="gigascience_rebuttal" />
 [[images/extra/gigascience_rebuttal_figure.jpg]]
 
-Figure: maximum (cross) and minimum (circles) deviations for x1 and x2 with median profiles (solid and dashed lines, respectively).
+**Figure**: maximum (cross) and minimum (circles) deviations 
+for x1 and x2 with median profiles (solid and dashed lines, respectively).
 
 
 We have performed optimization with up to ten data sets with 5 features 
