@@ -6,6 +6,7 @@ Figure: maximum (cross) and minimum (circles) deviations
 for x1 and x2 with median profiles (solid and dashed lines, 
 respectively). 
 
+
 We have performed optimization with up to ten data sets with 5 features 
 and 300 samples. Each DATA scatter was drawn from a standard normal 
 distribution Ν(0,1). MODEL function generates data for each data set 
