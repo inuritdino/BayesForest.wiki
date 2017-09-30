@@ -105,4 +105,4 @@ formation, _Silva Fennica_, **50**,
 
 <a name="id7">[7]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
 Mikko Kaasalainen, Bayes Forest: a data-intensive generator of morphological tree
-clones, _GigaScience_, **in press**.
+clones, _GigaScience_, free online: [https://doi.org/10.1093/gigascience/gix079](https://doi.org/10.1093/gigascience/gix079).

@@ -34,7 +34,8 @@ of the optimization routine.
 ### Espoo maple tree virtual clones
 
 Some morphological clones obtained during Espoo maple tree studies (see 
-[Potapov et al., GigaScience](https://github.com/inuritdino/BayesForest/wiki#id7))
+[Potapov et al., GigaScience,
+2017](https://github.com/inuritdino/BayesForest/wiki#id7), available [online](https://doi.org/10.1093/gigascience/gix079))
 
 [[images/extra/trees-3d.jpg]]
 
