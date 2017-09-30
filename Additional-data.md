@@ -31,13 +31,60 @@ of data sets even more. Thus, it is purely a characteristic
 of the optimization routine.
 
 
-### Espoo maple tree virtual clones
+### Espoo maple virtual clones
 
-Some morphological clones obtained during Espoo maple tree studies (see 
+Some morphological clones (*best-fit* SSM) obtained during Espoo maple studies (see
 [Potapov et al., GigaScience,
-2017](https://github.com/inuritdino/BayesForest/wiki#id7), available [online](https://doi.org/10.1093/gigascience/gix079))
+2017](https://github.com/inuritdino/BayesForest/wiki#id7), available
+[online](https://doi.org/10.1093/gigascience/gix079))
 
 [[images/extra/trees-3d.jpg]]
 
 **Figure**: The Espoo maple QSM is in the middle, the best-fit SSMs are named by date,
 each having three clones presented. 
+
+### Additional materials for the Espoo maple studies
+
+The Espoo maple studies reported in [Potapov et al., GigaScience,
+2017](https://github.com/inuritdino/BayesForest/wiki#id7), available
+[online](https://doi.org/10.1093/gigascience/gix079))
+
+[morpho-clones.zie](data/morpho-clones.zip) archive contains the simulated data and
+all necessary information to repeat the simulations reported in the paper.
+
+The QSM data are located in EspooData.mat file. It contains several reconstruction
+models of the target tree, but we used only the model 1. Make sure the file is loaded
+into the MATLAB's workspace by:
+
+```matlab
+load('EspooData.mat');
+```
+
+The above command will create a variable called `EspooData`, which is accessed by the
+function BayesForest. To run a specific simulation with the configuration in, say,
+*input.txt* file just type at the MATLAB prompt:
+
+```matlab
+BayesForest('input.txt')
+```
+
+All configuration files are located in the folders named by date and time. For
+example:
+
+- The *rosette-shape* tree simulation is in *12.11.2016_18.22*
+- The *best-fit* SSM simulation is in *6.1.2017_19.15*
+
+Other simulations are available with their description in the lab-book `README`.
+
+The usual simulation time is long (up to several days on a modest computer). One can
+use simpler test runs for the Toolbox: see [the
+tutorial](https://github.com/inuritdino/BayesForest/wiki/Simple-examples).
+
+Besides MATLAB one needs LPFG. LPFG is a simulator based on the L+C language
+(L-system paradigm in C++ expressions). The simulator is available in the VLAB (Unix)
+or L-studio (Windows) packages from the Algorithmic Botany
+[website](http://algorithmicbotany.org/virtual_laboratory). The version used in this
+study was 4.4.0-2424 for 64-bit Mac OS (OS X version 10.11.6 El Capitan).
+
+LPFG simulates the growth of a tree (self-organizing tree model, from
+*sot-dist-1.2.8.zip* file).
