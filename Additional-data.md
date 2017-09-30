@@ -49,10 +49,10 @@ The Espoo maple studies reported in [Potapov et al., GigaScience,
 2017](https://github.com/inuritdino/BayesForest/wiki#id7), available
 [online](https://doi.org/10.1093/gigascience/gix079))
 
-[morpho-clones.zie](data/morpho-clones.zip) archive contains the simulated data and
+[morpho-clones.zip](data/morpho-clones.zip) archive contains the simulated data and
 all necessary information to repeat the simulations reported in the paper.
 
-The QSM data are located in EspooData.mat file. It contains several reconstruction
+The QSM data are located in *EspooData.mat* file. It contains several reconstruction
 models of the target tree, but we used only the model 1. Make sure the file is loaded
 into the MATLAB's workspace by:
 
@@ -74,7 +74,7 @@ example:
 - The *rosette-shape* tree simulation is in *12.11.2016_18.22*
 - The *best-fit* SSM simulation is in *6.1.2017_19.15*
 
-Other simulations are available with their description in the lab-book `README`.
+Other simulations are available with their description in the lab-book *README*.
 
 The usual simulation time is long (up to several days on a modest computer). One can
 use simpler test runs for the Toolbox: see [the

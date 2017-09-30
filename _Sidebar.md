@@ -25,3 +25,6 @@
 - [Ruotsinkylä pines](https://github.com/inuritdino/BayesForest/wiki/Data-samples#ruotsinkyla)
 
 **[[Additional material | Additional data]]**
+- [Espoo maple study: *best-fit*
+SSMs](https://github.com/inuritdino/BayesForest/wiki/Additional-data#espoo-maple-virtual-clones)
+- [Espoo maple study: all data](https://github.com/inuritdino/BayesForest/wiki/Additional-data#additional-materials-for-the-espoo-maple-studies)
