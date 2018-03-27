@@ -29,7 +29,7 @@ _U_<sub>d</sub>.
 The software described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1) is available
 on GitHub:
- - ([TreeQSM](https://github.com/InverseTampere/TreeQSM)). 
+ - [TreeQSM](https://github.com/InverseTampere/TreeQSM). 
 
 There are some other interesting QSM-related packages on GitHub:
 - [QSM-FaNNI](https://github.com/InverseTampere/qsm-fanni-matlab) for
@@ -38,6 +38,10 @@ the leaf coverage of the bare tree skeleton
 Addon](https://github.com/InverseTampere/qsm-blender-addons) for using
 QSM's in Blender 3D animations.
 
+All these packages are made available by [the Inverse Problems
+Research Group at Tampere University of
+Technology](http://math.tut.fi/inversegroup/).
+
 
 #### 1. Native format
 
@@ -45,13 +49,13 @@ The native (text) format in which BayesForest accepts _U_<sub>d</sub>
 data sets is a result of a surface reconstruction from Terrestrial
 Laser Scanning (TLS) data described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1) (see
-[TreeQSM](https://github.com/InverseTampere/TreeQSM)). This format is
-described in function `import_qsm_data` (see `help
+[TreeQSM](https://github.com/InverseTampere/TreeQSM) package). This
+format is described in function `import_qsm_data` (see `help
 import_qsm_data`). The native format was developed for the algorithm
 described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1), which takes
 as an input TLS point cloud (real measurements) and produces QSM
-([TreeQSM](https://github.com/InverseTampere/TreeQSM)).
+([TreeQSM](https://github.com/InverseTampere/TreeQSM) package).
 
 The native format describes _basic_ geometrical and topological relations of branches
 and segments constituting them. For example, orientational vectors of segments,
