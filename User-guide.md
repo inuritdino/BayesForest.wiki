@@ -22,9 +22,11 @@ BayesForest, it is a stage where all _scientific_ action takes place.
 
 ## QSM
 
-The Quantitative Structure Model (QSM) is essentially a reconstruction
-of a real tree. QSM is used to _extract_ structural feature data sets
-_U_<sub>d</sub>. 
+The Quantitative Structure Model (QSM, first introduced by [Raumonen
+et al., Rem Sens,
+2013](https://github.com/inuritdino/BayesForest/wiki#id1)) is
+essentially a reconstruction of a real tree. QSM is used to _extract_
+structural feature data sets _U_<sub>d</sub>.
 
 The software described in [Raumonen et al., Rem Sens,
 2013](https://github.com/inuritdino/BayesForest/wiki#id1) is available
