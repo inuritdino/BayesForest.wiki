@@ -103,6 +103,8 @@ Mikko Kaasalainen, Data-based stochastic modeling of tree growth and structure
 formation, _Silva Fennica_, **50**,
 2016. [http://dx.doi.org/10.14214/sf.1413](http://dx.doi.org/10.14214/sf.1413)
 
-<a name="id7">[7]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom, Pasi Raumonen,
-Mikko Kaasalainen, Bayes Forest: a data-intensive generator of morphological tree
-clones, _GigaScience_, free online: [https://doi.org/10.1093/gigascience/gix079](https://doi.org/10.1093/gigascience/gix079).
+<a name="id7">[7]</a> Ilya Potapov, Marko Järvenpää, Markku Åkerblom,
+Pasi Raumonen, Mikko Kaasalainen, Bayes Forest: a data-intensive
+generator of morphological tree clones, _GigaScience_ 6(10),
+1&ndash;13, free online:
+[https://doi.org/10.1093/gigascience/gix079](https://doi.org/10.1093/gigascience/gix079).
